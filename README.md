@@ -4,6 +4,11 @@ titre: ROS Workflows
 
 # ROS Workflows
 
+> [!WARNING]
+> **Dépôt archivé, remplacé par [`catie-aq/workflows`](https://github.com/catie-aq/workflows).**
+>
+> Ne pas l'utiliser pour un nouveau projet : partir du guide [Adopter un pipeline](https://github.com/catie-aq/workflows/blob/main/docs/GU-001_adopter-un-pipeline.md). Les projets qui appellent déjà ces workflows peuvent continuer, mais aucun correctif ne sera plus apporté ici.
+
 Ce dépôt contient des workflows GitHub Actions réutilisables et des actions composites pour compiler, tester, analyser et livrer des paquets ROS 2 : CI complète (`ros2-ci.yml`), paquets Debian et documentation d'API (`ros2-release.yml`), tag et release (`ros-tag.yml`). Chaque workflow et chaque action est décrit dans `docs/`. Vue d'ensemble de tous les workflows `catie-aq` : dépôt `catie-aq/sonu_workflow` (REF-001).
 
 ## Workflows réutilisables
